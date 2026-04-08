@@ -15,7 +15,7 @@ public class University {
         return university;
     }
 
-    public void conductExam() {
+    public void startExam() {
         System.out.println("Контролното в " + name + " започна!");
     }
 }
